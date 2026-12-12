@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Домино — семейное кафе в Смоленске с 1998 года</title>
+<meta name="description" content="Домино: семейное кафе в Смоленске. Легендарные блины, супы, салаты и пицца. Четыре адреса, доставка. Телефон +7 (4812) 38-15-10.">
+<meta name="theme-color" content="#f0562a">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;600;700;800&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#menu">Перейти к меню</a>
+
+<header class="hdr" id="hdr">
+  <a class="brand" href="#top" aria-label="Домино, на главную">
+    <img src="assets/img/logo.jpg" alt="" width="48" height="48">
+    <span class="brand-txt">ДОМИНО<small>семейное кафе · Смоленск</small></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Разделы">
+    <a href="#menu">Меню</a>
+    <a href="#blini">Блины</a>
+    <a href="#history">О нас</a>
+    <a href="#places">Адреса</a>
+  </nav>
+  <div class="hdr-right">
+    <a class="hdr-phone" href="tel:+74812381510">38-15-10</a>
+    <a class="btn btn-orange btn-sm" href="tel:+74812381510">Заказать</a>
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="kicker">Смоленск · с 1998 года</p>
+        <h1>Легендарные<br>блины <em>Домино</em></h1>
+        <p>Семейное кафе, в которое возвращаются семьями. Блины, супы, салаты и пицца, домашние обеды и завтраки весь день.</p>
+        <div class="hero-actions">
+          <a class="btn btn-cream" href="#menu">Смотреть меню</a>
+          <a class="btn btn-line" href="tel:+74812381510">Заказать доставку</a>
+        </div>
+        <p class="hero-note">Четыре адреса в Смоленске · доставка · бронь столов</p>
+      </div>
+      <div class="hero-media">
+        <img src="assets/img/blini-plate.jpg" alt="Блины Домино с сырной начинкой" width="900" height="1125">
+        <span class="hero-badge"><b>28</b><span>лет<br>с 1998</span></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="facts">
+    <div class="facts-grid">
+      <div><b>28 лет</b><span>кормим Смоленск с 1998 года</span></div>
+      <div><b>4 адреса</b><span>в центре и Заднепровье</span></div>
+      <div><b>18 428</b><span>подписчиков в сообществе</span></div>
+      <div><b>Доставка</b><span>по городу и самовывоз</span></div>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="menu-head">
+      <div>
+        <p class="label">меню</p>
+        <h2>Что заказать<br>в <em>Домино</em></h2>
+      </div>
+      <p class="menu-note">Цены из действующего меню. Часть позиций может отличаться по адресам.</p>
+    </div>
+
+    <div class="tabs" id="tabs" role="tablist" aria-label="Категории меню">
+      <button class="tab is-on" data-cat="blini" role="tab" aria-selected="true">Блины</button>
+      <button class="tab" data-cat="soup" role="tab" aria-selected="false">Супы</button>
+      <button class="tab" data-cat="salad" role="tab" aria-selected="false">Салаты</button>
+      <button class="tab" data-cat="pizza" role="tab" aria-selected="false">Пицца</button>
+      <button class="tab" data-cat="dessert" role="tab" aria-selected="false">Десерты</button>
+    </div>
+
+    <div class="panels">
+      <div class="panel is-on" data-panel="blini">
+        <figure class="cat-photo"><img src="assets/img/blini-plate.jpg" alt="Блины на тарелке" width="900" height="1125"></figure>
+        <ul class="cat-list">
+          <li><div><b>Блины с мясом</b><span>Фарш свиной, куриный и говяжий, лук, яйцо, белый соус</span></div><strong>215 ₽</strong></li>
+          <li><div><b>Блины «Домино»</b><span>Сыр гауда, чеснок и майонез</span></div><strong>225 ₽</strong></li>
+          <li><div><b>Блины с красной рыбой</b><span>Слабосолёный лосось, сливочный вкус</span></div><strong>265 ₽</strong></li>
+          <li><div><b>Блины с щучьей икрой</b><span>Щучья икра и тонкий блин</span></div><strong>235 ₽</strong></li>
+        </ul>
+      </div>
+
+      <div class="panel" data-panel="soup">
+        <figure class="cat-photo"><img src="assets/img/dish-soup.jpg" alt="Солянка" width="900" height="675" loading="lazy"></figure>
+        <ul class="cat-list">
+          <li><div><b>Борщ горячий</b><span>Свёкла, капуста, томаты, свинина, сметана</span></div><strong>215 ₽</strong></li>
+          <li><div><b>Солянка</b><span>Мясной бульон, сосиски, сервелат, оливки, лимон</span></div><strong>245 ₽</strong></li>
+          <li><div><b>Крем-суп из тыквы</b><span>Тыква, сливки, имбирь</span></div><strong>195 ₽</strong></li>
+          <li><div><b>Суп-лапша куриная</b><span>Куриный бульон, грудка, домашняя лапша</span></div><strong>135 ₽</strong></li>
+        </ul>
+      </div>
+
+      <div class="panel" data-panel="salad">
+        <figure class="cat-photo"><img src="assets/img/dish-salad.jpg" alt="Салат" width="900" height="675" loading="lazy"></figure>
+        <ul class="cat-list">
+          <li><div><b>Салат Оливье</b><span>Варёная колбаса, яйцо, овощи, горошек, майонез</span></div><strong>185 ₽</strong></li>
+          <li><div><b>Цезарь с цыплёнком</b><span>Грудка, черри, пармезан, айсберг, гренки</span></div><strong>265 ₽</strong></li>
+          <li><div><b>Салат «Золотая осень»</b><span>Тыква, яблоко, морковь, семечки, медово-лимонная заправка</span></div><strong>119 ₽</strong></li>
+          <li><div><b>Сельдь под шубой</b><span>Филе сельди, картофель, морковь, свёкла, яйцо</span></div><strong>175 ₽</strong></li>
+        </ul>
+      </div>
+
+      <div class="panel" data-panel="pizza">
+        <figure class="cat-photo"><img src="assets/img/dish-pizza.jpg" alt="Пицца" width="900" height="675" loading="lazy"></figure>
+        <ul class="cat-list">
+          <li><div><b>Пицца «Маргарита»</b><span>Томатный соус, моцарелла, помидоры</span></div><strong>689 ₽</strong></li>
+          <li><div><b>Пицца «Пепперони»</b><span>Моцарелла и острые колбаски пепперони</span></div><strong>689 ₽</strong></li>
+          <li><div><b>Пицца «Баварская»</b><span>Бекон, охотничьи колбаски, чоризо, перец, BBQ</span></div><strong>749 ₽</strong></li>
+          <li><div><b>Пицца «Сырная»</b><span>Белый соус, твёрдый сыр и моцарелла</span></div><strong>749 ₽</strong></li>
+        </ul>
+      </div>
+
+      <div class="panel" data-panel="dessert">
+        <figure class="cat-photo"><img src="assets/img/dish-dessert.jpg" alt="Десерт" width="900" height="675" loading="lazy"></figure>
+        <ul class="cat-list">
+          <li><div><b>Торт «Сапшо»</b><span>Медовые коржи и варёная сгущёнка</span></div><strong>215 ₽</strong></li>
+          <li><div><b>Чизкейк клубничный</b><span>Бисквит, сырный крем, клубника и желе</span></div><strong>259 ₽</strong></li>
+          <li><div><b>Корзиночка с малиной</b><span>Слоёное тесто, творожная начинка, малина</span></div><strong>145 ₽</strong></li>
+          <li><div><b>Витаминный десерт</b><span>Клубника, киви, персик, сливки и заварной крем</span></div><strong>155 ₽</strong></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="blini" id="blini">
+    <div class="blini-photo">
+      <img src="assets/img/blini-plate.jpg" alt="Блины Домино" width="900" height="1125" loading="lazy">
+    </div>
+    <div class="blini-copy">
+      <p class="label label-light">главное блюдо</p>
+      <h2>Блины, которые<br>помнят вас <em>с 1998</em></h2>
+      <p>Тонкие блины по домашнему рецепту: с мясом, сыром, красной рыбой и щучьей икрой. Их заказывают на завтрак, обед и просто так.</p>
+      <ul class="blini-list">
+        <li><span>Блины с мясом</span><b>215 ₽</b></li>
+        <li><span>Блины «Домино»</span><b>225 ₽</b></li>
+        <li><span>С красной рыбой</span><b>265 ₽</b></li>
+      </ul>
+      <a class="btn btn-cream" href="tel:+74812381510">Заказать блины</a>
+    </div>
+  </section>
+
+  <section class="history" id="history">
+    <div class="history-photo">
+      <img src="assets/img/heritage.jpg" alt="Историческое здание на Дзержинского в Смоленске" width="1000" height="750" loading="lazy">
+      <span>Смоленск, архивное фото</span>
+    </div>
+    <div class="history-copy">
+      <p class="label">о нас</p>
+      <h2>Место, которое<br>стало <em>городским</em></h2>
+      <p>В 1998 году на улице Дзержинского открылось «Домино», одно из первых заведений быстрого питания в Смоленске. За 28 лет здесь выросло целое поколение смолян.</p>
+      <p>Кто-то приходил сюда после школы, кто-то отмечал первый день рождения. Мы по-прежнему готовим домашнюю еду и работаем так, чтобы возвращаться хотелось.</p>
+      <div class="history-stats">
+        <div><b>1998</b><span>год открытия</span></div>
+        <div><b>28</b><span>лет вместе</span></div>
+        <div><b>4</b><span>адреса в городе</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery">
+    <figure><img src="assets/img/interior1.jpg" alt="Зал Домино с деревянными балками" width="800" height="800" loading="lazy"></figure>
+    <figure><img src="assets/img/interior2.jpg" alt="Кафе Домино в Смоленске" width="800" height="800" loading="lazy"></figure>
+    <figure><img src="assets/img/interior3.jpg" alt="Летняя веранда Домино" width="800" height="800" loading="lazy"></figure>
+    <figure><img src="assets/img/staff.jpg" alt="Команда кафе Домино" width="900" height="675" loading="lazy"></figure>
+  </section>
+
+  <section class="places" id="places">
+    <div class="places-head">
+      <p class="label">адреса</p>
+      <h2>Где <em>найти</em></h2>
+      <p>Четыре кафе в Смоленске. Доставка по городу и самовывоз.</p>
+    </div>
+    <div class="places-grid">
+      <article class="place">
+        <span class="p-num">01</span>
+        <h3>Дзержинского, 16</h3>
+        <p>09:00–23:59</p>
+        <a href="tel:+74812381510">+7 (4812) 38-15-10</a>
+      </article>
+      <article class="place">
+        <span class="p-num">02</span>
+        <h3>Кирова, 27В</h3>
+        <p>09:00–22:00</p>
+        <a href="tel:+74812381510">+7 (4812) 38-15-10</a>
+      </article>
+      <article class="place">
+        <span class="p-num">03</span>
+        <h3>Багратиона, 12/13</h3>
+        <p>10:00–22:00</p>
+        <a href="tel:+74812381510">+7 (4812) 38-15-10</a>
+      </article>
+      <article class="place">
+        <span class="p-num">04</span>
+        <h3>ТЦ «Рим», Рыленкова, 18</h3>
+        <p>10:00–22:00</p>
+        <a href="tel:+74812381510">+7 (4812) 38-15-10</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="delivery">
+    <div class="delivery-inner">
+      <div>
+        <p class="label label-light">доставка</p>
+        <h2>Блины домой<br>или в <em>офис</em></h2>
+        <p>Привезём по Смоленску. Заказ по телефону или в сообществе.</p>
+      </div>
+      <div class="delivery-actions">
+        <a class="btn btn-cream" href="tel:+74812381510">+7 (4812) 38-15-10</a>
+        <a class="btn btn-line" href="https://vk.com/dominosmolensk" target="_blank" rel="noopener">Написать в ВК</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <img src="assets/img/logo.jpg" alt="" width="52" height="52">
+      <span>ДОМИНО<small>семейное кафе · Смоленск</small></span>
+    </div>
+    <p class="foot-note">Демонстрационный сайт. Сделан самостоятельно, без заказа, чтобы показать, как может выглядеть сайт «Домино». Данные, цены и фото из открытых источников: сообщество ВК и архив сайта.</p>
+    <p class="foot-author"><a href="https://argamepro.github.io/portfolio/" target="_blank" rel="noopener">Арсений · разработка сайтов</a></p>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a href="tel:+74812381510">Позвонить</a>
+  <a class="mb-main" href="#menu">Меню</a>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
